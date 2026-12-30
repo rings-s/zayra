@@ -9,10 +9,34 @@ wheels/
 # Virtual environments
 .venv
 
-# Local settings and uploads
+# Local settings, keys and uploads. Never commit real values.
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
 backend/media/
 backend/private/
 backend/staticfiles/
 .pytest_cache/
 .ruff_cache/
+.coverage
+htmlcov/
+
+# Files that running the project leaves behind
+celerybeat-schedule*
+/schema.yml
+*.log
+*.dump
+*.sqlite3
+
+# Node, for the dashboard and the mobile app
+node_modules/
+.svelte-kit/
+.expo/
+
+# Editors and systems
+.idea/
+.vscode/
+.DS_Store
