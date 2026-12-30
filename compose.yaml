@@ -1,0 +1,23 @@
+# Local PostgreSQL and Redis. Ports avoid clashing with other projects.
+name: zayra
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: zayra
+      POSTGRES_PASSWORD: zayra
+      POSTGRES_DB: zayra
+    ports: ["127.0.0.1:55432:5432"]
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zayra"]
+      interval: 2s
+      retries: 20
+
+  redis:
+    image: redis:8-alpine
+    ports: ["127.0.0.1:56379:6379"]
+
+volumes:
+  db:

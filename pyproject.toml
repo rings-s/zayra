@@ -1,0 +1,59 @@
+[project]
+name = "zayra"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ahmed Bashir" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "celery>=5.7.0",
+    "django>=6.1.4",
+    "django-cors-headers>=4.9.0",
+    "django-environ>=0.14.0",
+    "djangorestframework>=3.18.3",
+    "drf-spectacular>=0.30.0",
+    "httpx>=0.29.0",
+    "pillow>=13.0.0",
+    "polar-sdk>=1.9.0",
+    "psycopg[binary]>=3.3.11",
+    "pyjwt>=2.15.1",
+    "pynacl>=1.6.2",
+    "pyotp>=2.12.5",
+    "redis>=8.2.1",
+    "telnyx>=4.195.0",
+]
+
+[project.scripts]
+zayra = "zayra:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-django>=4.14.0",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "backend.settings"
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]
+addopts = "-q --strict-markers -n 4"
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "DJ", "S", "DTZ"]
+ignore = ["DJ001"]  # nullable text is used where a unique column must allow "none"
+
+[tool.ruff.lint.per-file-ignores]
+"backend/tests/*" = ["S"]

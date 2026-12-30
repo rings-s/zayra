@@ -1,0 +1,72 @@
+{
+    "type": "customer.state_changed",
+    "timestamp": "2026-12-30T04:01:45.632733Z",
+    "api_version": "2026-10",
+    "data": {
+        "id": "1027c4d1-c386-4bc4-8d61-3e30d8f16adf",
+        "created_at": "2026-12-23T04:01:45.632733Z",
+        "modified_at": null,
+        "metadata": {},
+        "external_id": null,
+        "email": "greta.garbo@polar.sh",
+        "email_verified": true,
+        "type": "individual",
+        "name": "Greta Garbo",
+        "billing_name": "Greta Garbo",
+        "billing_address": {
+            "line1": "Storgatan 28",
+            "line2": null,
+            "postal_code": "903 26",
+            "city": "Ume\u00e5",
+            "state": null,
+            "country": "SE"
+        },
+        "tax_id": null,
+        "locale": null,
+        "organization_id": "00000000-0000-4000-8000-000000000001",
+        "default_payment_method_id": null,
+        "deleted_at": null,
+        "first_user_event_at": null,
+        "avatar_url": "https://img.logo.dev/polar.sh?size=64&retina=true&token=pk_F9AlCmtZTqK_Ky1UDqCs9Q&fallback=404",
+        "active_subscriptions": [
+            {
+                "id": "7311d8a3-c2ce-4f44-bed4-d57b1e2feb89",
+                "created_at": "2026-12-27T04:01:45.632733Z",
+                "modified_at": null,
+                "custom_field_data": {},
+                "metadata": {},
+                "status": "active",
+                "amount": 1000,
+                "currency": "usd",
+                "recurring_interval": "month",
+                "current_period_start": "2026-12-27T04:01:45.632733Z",
+                "current_period_end": "2027-01-27T04:01:45.632733Z",
+                "trial_start": null,
+                "trial_end": null,
+                "cancel_at_period_end": false,
+                "canceled_at": null,
+                "started_at": "2026-12-27T04:01:45.632733Z",
+                "ends_at": null,
+                "product_id": "c9e9c616-612e-4696-a6ce-cc1b78e51061",
+                "discount_id": null,
+                "seats": null,
+                "units": null,
+                "price_id": "0741c7a8-7ce4-4c82-9807-2e8c35bf992d",
+                "meters": []
+            }
+        ],
+        "granted_benefits": [
+            {
+                "id": "6ec9d286-63ca-428d-95f4-b3b2e4b06ce6",
+                "created_at": "2026-12-30T04:01:45.632733Z",
+                "modified_at": null,
+                "granted_at": "2026-12-30T04:01:45.633981Z",
+                "benefit_id": "008a05a6-c464-4159-8324-c9859b810e76",
+                "benefit_type": "custom",
+                "benefit_metadata": {},
+                "properties": {}
+            }
+        ],
+        "active_meters": []
+    }
+}
