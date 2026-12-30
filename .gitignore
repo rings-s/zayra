@@ -15,7 +15,9 @@ wheels/
 !.env.example
 *.pem
 *.key
-.claude/settings.local.json
+.claude/
+CLAUDE.md
+CLAUDE.local.md
 backend/media/
 backend/private/
 backend/staticfiles/
